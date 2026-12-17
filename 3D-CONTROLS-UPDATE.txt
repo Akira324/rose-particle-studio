@@ -1,0 +1,14 @@
+3D Exploration Mode update
+
+Controls:
+- Drag: orbit horizontally and vertically.
+- Mouse wheel: zoom in/out.
+- Touch drag: orbit.
+- Pinch: zoom.
+- Double-click: reset to the original camera view.
+- Automatic slow rotation resumes after 4 seconds of inactivity.
+
+The rose geometry, formation animation, typography, and phrase selection system are preserved.
+Install dependencies with: npm install
+Start development server with: npm run dev
+Production build: npm run build
